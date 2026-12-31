@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="My Daily Tasks - A premium daily task planner."
+    />
+    <title>My Daily Tasks | Premium Planner</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand">
+          <span class="brand-mark">✓</span>
+          <span>My Daily Tasks</span>
+        </a>
+
+        <div class="header-note">Organize your day. Achieve more.</div>
+      </div>
+    </header>
+
+    <main class="container" id="home">
+      <!-- Introduction -->
+      <section class="intro">
+        <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+
+        <h1>Good day! <span>👋</span></h1>
+
+        <p class="subtitle">
+          A little progress each day adds up to big results.
+        </p>
+
+        <a href="#planner" class="get-started"> GET STARTED <span>→</span> </a>
+      </section>
+
+      <!-- Add Task Section -->
+      <section class="task-panel" id="planner">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">DAILY PLANNER</p>
+            <h2>Add a new task</h2>
+          </div>
+
+          <div class="date-chip" id="today-date"></div>
+        </div>
+
+        <form class="task-form" id="task-form">
+          <div class="field">
+            <label for="task-title">Task title</label>
+
+            <input
+              type="text"
+              id="task-title"
+              placeholder="What needs to be done?"
+              maxlength="100"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="due-date">Due date</label>
+
+            <input type="date" id="due-date" />
+          </div>
+
+          <div class="field">
+            <label for="priority">Priority</label>
+
+            <select id="priority" required>
+              <option value="">Select priority</option>
+              <option value="Low">Low</option>
+              <option value="Medium">Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+
+          <button class="add-button" type="submit">＋ Add Task</button>
+        </form>
+
+        <p class="form-note" id="form-note">
+          Your tasks are saved automatically.
+        </p>
+      </section>
+
+      <!-- Tasks Section -->
+      <section class="tasks-section">
+        <div class="tasks-top">
+          <div>
+            <p class="eyebrow">STAY ON TRACK</p>
+
+            <h2>
+              Today's tasks
+              <span class="count" id="total-count">0</span>
+            </h2>
+          </div>
+
+          <!-- Filters -->
+          <div class="filters">
+            <button type="button" class="filter active" data-filter="All">
+              All <span id="all-count">0</span>
+            </button>
+
+            <button type="button" class="filter" data-filter="Active">
+              Active <span id="active-count">0</span>
+            </button>
+
+            <button type="button" class="filter" data-filter="Completed">
+              Completed <span id="completed-count">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tasks are generated using JavaScript -->
+        <ul class="task-list" id="task-list"></ul>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        Made for a more focused day
+        <span>•</span>
+        My Daily Tasks
+      </footer>
+    </main>
+
+    <script src="../javaScript/script.js"></script>
+  </body>
+</html>
