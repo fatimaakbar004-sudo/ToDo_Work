@@ -33,12 +33,13 @@ My Daily Tasks is a user-friendly task management application built using HTML5,
 ```text
 todo-application/
 │
-├── index.html
+├── html/
+|   └── index.html
 │
 ├── css/
 │   └── style.css
 │
-├── js/
+├── javaScript/
 │   └── script.js
 │
 └── README.md
